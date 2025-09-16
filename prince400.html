@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Prince Ceramics — Manufacturer of Cups, Mugs & Handicrafts</title>
+  <meta name="description" content="Prince Ceramics — Manufacture of cups, mugs, jugs, spoons, flower pots and ceramic handicraft. Gata No. 80/84, Agwal, Khurja, UP." />
+  <link rel="icon" href="https://via.placeholder.com/64?text=PC" />
+  <style>
+    :root {
+      --primary: #ff5722;
+      --secondary: #2196f3;
+      --accent: #ffc107;
+      --bg: #fdfdfd;
+      --text: #333;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(180deg,#ffffff,#f2f6ff);
+      color: var(--text);
+    }
+    header{
+      background: linear-gradient(90deg,var(--primary),var(--secondary));
+      color:#fff;
+      padding:20px;
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:space-between;
+      box-shadow:0 4px 12px rgba(0,0,0,.2);
+    }
+    header h1{font-size:24px;letter-spacing:1px;}
+    header .sub{font-size:14px;opacity:.9;}
+    .contact{text-align:right;}
+    .tel{background:#fff;color:var(--primary);padding:8px 14px;border-radius:30px;font-weight:bold;text-decoration:none;transition:.3s;}
+    .tel:hover{background:var(--accent);color:#fff;}
+
+    main{padding:30px;}
+    .hero{
+      display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;margin-bottom:40px;
+    }
+    .hero img{width:100%;border-radius:15px;box-shadow:0 6px 20px rgba(0,0,0,.15);}
+    .hero h2{font-size:28px;margin-bottom:10px;color:var(--primary);}
+    .hero p{font-size:16px;line-height:1.5;color:#444;}
+    .btn{display:inline-block;padding:10px 18px;margin-top:12px;border-radius:25px;background:var(--secondary);color:#fff;text-decoration:none;font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,.2);transition:.3s;}
+    .btn:hover{background:var(--primary);}
+
+    .section-title{font-size:24px;margin:20px 0;color:var(--secondary);text-align:center;}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;}
+    .card{background:#fff;border-radius:15px;padding:16px;box-shadow:0 6px 20px rgba(0,0,0,.1);transition:.3s;}
+    .card:hover{transform:translateY(-5px);}
+    .card img{width:100%;height:200px;object-fit:cover;border-radius:12px;}
+    .card h3{margin:12px 0 6px;font-size:18px;color:var(--primary);}
+    .card p{font-size:14px;color:#666;}
+
+    footer{margin-top:40px;background:linear-gradient(90deg,var(--secondary),var(--primary));color:#fff;padding:20px;text-align:center;font-size:14px;}
+
+    /* Floating Cart */
+    .cart{position:fixed;right:20px;bottom:20px;background:var(--accent);color:#fff;padding:12px 18px;border-radius:50px;box-shadow:0 6px 20px rgba(0,0,0,.2);cursor:pointer;}
+    .modal{position:fixed;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;}
+    .modal .panel{background:#fff;border-radius:12px;padding:20px;max-width:600px;width:100%;}
+
+    @media(max-width:768px){
+      .hero{grid-template-columns:1fr;}
+      header{flex-direction:column;align-items:flex-start;}
+      .contact{text-align:left;margin-top:10px;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Prince Ceramics</h1>
+      <div class="sub">Manufacturer of Cups, Mugs, Jugs, Spoons, Flower Pots & Handicrafts</div>
+    </div>
+    <div class="contact">
+      <div style="font-weight:600">Gata No. 80/84, Agwal, Khurja, Uttar Pradesh 203131</div>
+      <a class="tel" href="tel:+917017256336">📞 +91 70172 56336</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="https://via.placeholder.com/800x500?text=Prince+Ceramics+Showcase" alt="Showcase">
+      <div>
+        <h2>Beautiful Handmade Ceramics from Khurja</h2>
+        <p>We design and manufacture high-quality ceramics: cups, mugs, jugs, spoons, flower pots and decorative handicrafts. Perfect blend of tradition and modern style.</p>
+        <a href="tel:+917017256336" class="btn">Call Now</a>
+        <a href="https://wa.me/917017256336" class="btn" style="background:var(--accent);margin-left:10px">WhatsApp</a>
+      </div>
+    </section>
+
+    <h2 class="section-title">Our Products</h2>
+    <div class="grid" id="productGrid"></div>
+
+    <h2 class="section-title">Gallery</h2>
+    <div class="grid">
+      <img src="file:///D:/ravi/Ravi%20soni%20file/gst%20doc/PRINCE%20CERAMICS/WhatsApp%20Image%202025-07-28%20at%206.00.41%20PM%20(1).jpeg">
+      <img src="file:///D:/ravi/Ravi%20soni%20file/gst%20doc/PRINCE%20CERAMICS/WhatsApp%20Image%202025-07-28%20at%205.59.53%20PM%20(4).jpeg">
+      <img src="file:///D:/ravi/Ravi%20soni%20file/gst%20doc/PRINCE%20CERAMICS/WhatsApp%20Image%202025-07-28%20at%206.00.41%20PM%20(3).jpeg">
+      <img src="file:///D:/ravi/Ravi%20soni%20file/gst%20doc/PRINCE%20CERAMICS/WhatsApp%20Image%202025-07-28%20at%206.00.41%20PM.jpeg">
+    </div>
+
+    <h2 class="section-title">Contact Us</h2>
+    <form style="max-width:600px;margin:0 auto;background:#fff;padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.1);">
+      <label>Name</label>
+      <input style="width:100%;padding:10px;border-radius:8px;border:1px solid #ccc;margin-bottom:10px;">
+      <label>Phone</label>
+      <input style="width:100%;padding:10px;border-radius:8px;border:1px solid #ccc;margin-bottom:10px;">
+      <label>Message</label>
+      <textarea rows="4" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ccc;margin-bottom:10px;"></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </main>
+
+  <footer>
+    © Prince Ceramics — Gata No. 80/84, Agwal, Khurja, Uttar Pradesh 203131 | Phone: +91 70172 56336
+  </footer>
+
+  <div class="cart" id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</div>
+
+  <div class="modal" id="cartModal">
+    <div class="panel">
+      <h3>Your Cart</h3>
+      <div id="cartList"></div>
+      <button onclick="document.getElementById('cartModal').style.display='none'" class="btn" style="margin-top:10px">Close</button>
+    </div>
+  </div>
+
+  <script>
+    const products=[
+      {id:1,title:'Classic Ceramic Cup',desc:'200ml, dishwasher safe',price:60,img:'https://via.placeholder.com/400x300?text=Cup'},
+      {id:2,title:'Handmade Mug',desc:'350ml, hand painted',price:120,img:'https://via.placeholder.com/400x300?text=Mug'},
+      {id:3,title:'Ceramic Jug',desc:'1L capacity',price:380,img:'https://via.placeholder.com/400x300?text=Jug'},
+      {id:4,title:'Ceramic Spoon (set)',desc:'Set of 6',price:150,img:'https://via.placeholder.com/400x300?text=Spoon'},
+      {id:5,title:'Flower Pot',desc:'Decorative indoor pot',price:220,img:'https://via.placeholder.com/400x300?text=Flower+Pot'},
+      {id:6,title:'Handicraft Bowl',desc:'Decorative piece',price:320,img:'https://via.placeholder.com/400x300?text=Handicraft'}
+    ];
+
+    const grid=document.getElementById('productGrid');
+    const cart={};
+    products.forEach(p=>{
+      const card=document.createElement('div');
+      card.className='card';
+      card.innerHTML=`<img src="${p.img}"><h3>${p.title}</h3><p>${p.desc} • ₹${p.price}</p><a href="#" class="btn" onclick="addToCart(${p.id});return false;">Add to Cart</a>`;
+      grid.appendChild(card);
+    });
+
+    function addToCart(id){
+      cart[id]=(cart[id]||0)+1;
+      updateCart();
+    }
+
+    function updateCart(){
+      document.getElementById('cartCount').textContent=Object.values(cart).reduce((a,b)=>a+b,0);
+      const list=document.getElementById('cartList');
+      list.innerHTML='';
+      for(const id in cart){
+        const p=products.find(x=>x.id==id);
+        list.innerHTML+=`<div>${p.title} × ${cart[id]} — ₹${p.price*cart[id]}</div>`;
+      }
+    }
+
+    document.getElementById('cartBtn').onclick=()=>{
+      document.getElementById('cartModal').style.display='flex';
+    }
+  </script>
+</body>
+</html>
